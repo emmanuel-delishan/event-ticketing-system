@@ -1,0 +1,33 @@
+2024-12-04T11:42:05.432+05:30  INFO 2060 --- [main] c.t.EventTicketingSystemApplication      : Starting EventTicketingSystemApplication using Java 17.0.13 with PID 2060 (C:\Users\Delishan\Desktop\event-ticketing-system\event-ticketing-system\target\classes started by Delishan in C:\Users\Delishan\Desktop\event-ticketing-system\event-ticketing-system)
+2024-12-04T11:42:05.439+05:30 DEBUG 2060 --- [main] c.t.EventTicketingSystemApplication      : Running with Spring Boot v3.1.5, Spring v6.0.13
+2024-12-04T11:42:05.441+05:30  INFO 2060 --- [main] c.t.EventTicketingSystemApplication      : No active profile set, falling back to 1 default profile: "default"
+2024-12-04T11:42:06.676+05:30  INFO 2060 --- [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port(s): 8080 (http)
+2024-12-04T11:42:06.686+05:30  INFO 2060 --- [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2024-12-04T11:42:06.687+05:30  INFO 2060 --- [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.15]
+2024-12-04T11:42:06.805+05:30  INFO 2060 --- [main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2024-12-04T11:42:06.805+05:30  INFO 2060 --- [main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 1310 ms
+2024-12-04T11:42:07.225+05:30  INFO 2060 --- [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port(s): 8080 (http) with context path ''
+2024-12-04T11:42:07.234+05:30  INFO 2060 --- [main] c.t.EventTicketingSystemApplication      : Started EventTicketingSystemApplication in 2.289 seconds (process running for 2.742)
+2024-12-04T12:21:57.223+05:30  INFO 24368 --- [main] c.t.EventTicketingSystemApplication      : Starting EventTicketingSystemApplication using Java 17.0.13 with PID 24368 (C:\Users\Delishan\Desktop\event-ticketing-system\event-ticketing-system\target\classes started by Delishan in C:\Users\Delishan\Desktop\event-ticketing-system\event-ticketing-system)
+2024-12-04T12:21:57.224+05:30 DEBUG 24368 --- [main] c.t.EventTicketingSystemApplication      : Running with Spring Boot v3.1.5, Spring v6.0.13
+2024-12-04T12:21:57.225+05:30  INFO 24368 --- [main] c.t.EventTicketingSystemApplication      : No active profile set, falling back to 1 default profile: "default"
+2024-12-04T12:21:57.889+05:30  INFO 24368 --- [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port(s): 8080 (http)
+2024-12-04T12:21:57.894+05:30  INFO 24368 --- [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2024-12-04T12:21:57.895+05:30  INFO 24368 --- [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.15]
+2024-12-04T12:21:57.949+05:30  INFO 24368 --- [main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2024-12-04T12:21:57.950+05:30  INFO 24368 --- [main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 678 ms
+2024-12-04T12:21:58.193+05:30  INFO 24368 --- [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port(s): 8080 (http) with context path ''
+2024-12-04T12:21:58.199+05:30  INFO 24368 --- [main] c.t.EventTicketingSystemApplication      : Started EventTicketingSystemApplication in 1.346 seconds (process running for 1.895)
+2024-12-04T12:43:51.726+05:30  INFO 3624 --- [main] c.t.EventTicketingSystemApplication      : Starting EventTicketingSystemApplication using Java 17.0.13 with PID 3624 (C:\Users\Delishan\Desktop\event-ticketing-system\event-ticketing-system\target\classes started by Delishan in C:\Users\Delishan\Desktop\event-ticketing-system\event-ticketing-system)
+2024-12-04T12:43:51.727+05:30 DEBUG 3624 --- [main] c.t.EventTicketingSystemApplication      : Running with Spring Boot v3.1.5, Spring v6.0.13
+2024-12-04T12:43:51.728+05:30  INFO 3624 --- [main] c.t.EventTicketingSystemApplication      : No active profile set, falling back to 1 default profile: "default"
+2024-12-04T12:43:52.204+05:30  INFO 3624 --- [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port(s): 8080 (http)
+2024-12-04T12:43:52.209+05:30  INFO 3624 --- [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2024-12-04T12:43:52.209+05:30  INFO 3624 --- [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.15]
+2024-12-04T12:43:52.255+05:30  INFO 3624 --- [main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2024-12-04T12:43:52.255+05:30  INFO 3624 --- [main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 497 ms
+2024-12-04T12:43:52.442+05:30  INFO 3624 --- [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port(s): 8080 (http) with context path ''
+2024-12-04T12:43:52.447+05:30  INFO 3624 --- [main] c.t.EventTicketingSystemApplication      : Started EventTicketingSystemApplication in 0.965 seconds (process running for 1.282)
+2024-12-04T12:45:23.333+05:30  INFO 3624 --- [http-nio-8080-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2024-12-04T12:45:23.341+05:30  INFO 3624 --- [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2024-12-04T12:45:23.341+05:30  INFO 3624 --- [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 0 ms
