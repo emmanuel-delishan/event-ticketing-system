@@ -21,11 +21,18 @@ public class SystemController {
 
     @PostMapping("/configure")
     public ResponseEntity<String> configureSystem(@RequestBody Map<String, Integer> config) {
-        systemConfig.updateConfig(
-                config.get("totalTickets"),
-                config.get("vendorReleaseRate"),
-                config.get("customerPurchaseRate")
-        );
+        Integer totalTickets = config.get("totalTickets");
+        Integer vendorRate = config.get("vendorReleaseRate");
+        Integer customerRate = config.get("customerPurchaseRate");
+
+        if (totalTickets == null || vendorRate == null || customerRate == null) {
+            return ResponseEntity.badRequest().body("Missing required configuration fields");
+        }
+        if (totalTickets < 0 || vendorRate < 0 || customerRate < 0) {
+            return ResponseEntity.badRequest().body("Configuration values must be non-negative");
+        }
+
+        systemConfig.updateConfig(totalTickets, vendorRate, customerRate);
         return ResponseEntity.ok("System configured successfully");
     }
 

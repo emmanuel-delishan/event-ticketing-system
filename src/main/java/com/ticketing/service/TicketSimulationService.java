@@ -9,6 +9,7 @@ import java.util.ArrayList;
 import java.util.List;
 import java.util.concurrent.ExecutorService;
 import java.util.concurrent.Executors;
+import java.util.concurrent.Future;
 
 @Service
 @RequiredArgsConstructor
@@ -16,28 +17,27 @@ public class TicketSimulationService {
     private final TicketPoolService ticketPoolService;
     private final SystemConfig systemConfig;
     private ExecutorService executorService;
-    private final List<Thread> simulationThreads = new ArrayList<>();
+    private final List<Future<?>> runningTasks = new ArrayList<>();
 
     public void startSimulation() {
         if (systemConfig.isSystemRunning()) return;
 
         systemConfig.setSystemRunning(true);
+        ticketPoolService.resetPool();
         executorService = Executors.newCachedThreadPool();
 
         // Create and start vendors
         for (int i = 0; i < 3; i++) {
             Vendor vendor = new Vendor(ticketPoolService, "Vendor-" + i, systemConfig.getVendorReleaseRate());
-            Thread vendorThread = new Thread(vendor);
-            vendorThread.start();
-            simulationThreads.add(vendorThread);
+            Future<?> task = executorService.submit(vendor);
+            runningTasks.add(task);
         }
 
         // Create and start customers
         for (int i = 0; i < 5; i++) {
             Customer customer = new Customer(ticketPoolService, "Customer-" + i, systemConfig.getCustomerPurchaseRate());
-            Thread customerThread = new Thread(customer);
-            customerThread.start();
-            simulationThreads.add(customerThread);
+            Future<?> task = executorService.submit(customer);
+            runningTasks.add(task);
         }
     }
 
@@ -45,8 +45,8 @@ public class TicketSimulationService {
         if (!systemConfig.isSystemRunning()) return;
 
         systemConfig.setSystemRunning(false);
-        simulationThreads.forEach(Thread::interrupt);
-        simulationThreads.clear();
+        runningTasks.forEach(task -> task.cancel(true));
+        runningTasks.clear();
 
         if (executorService != null) {
             executorService.shutdownNow();

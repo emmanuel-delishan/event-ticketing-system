@@ -6,10 +6,10 @@ import org.springframework.stereotype.Component;
 @Data
 @Component
 public class SystemConfig {
-    private int totalTickets = 1000;
-    private int vendorReleaseRate = 10;
-    private int customerPurchaseRate = 5;
-    private boolean systemRunning = false;
+    private volatile int totalTickets = 1000;
+    private volatile int vendorReleaseRate = 10;
+    private volatile int customerPurchaseRate = 5;
+    private volatile boolean systemRunning = false;
 
     public synchronized void updateConfig(int totalTickets, int vendorRate, int customerRate) {
         this.totalTickets = totalTickets;
